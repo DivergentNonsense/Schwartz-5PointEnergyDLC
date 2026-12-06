@@ -46,3 +46,12 @@ python scripts/verify_task.py F-7 --statement
 
 认领数值任务时，按该任务卡选用固定证书和对应复核命令，再在 Lean 中交付指定定理。B02 的单包及全量重放入口见 B02 任务卡。[数值实现与复核](reference/numerics/README.md)
 
+
+## 项目归属
+
+本项目是[超理论坛](https://chaoli.club/) **Lean Learning Meow 大语言模型众包形式化企划**的一部分。
+
+<p>
+  <img src="docs/assets/lean-learning-meow.png" alt="Lean Learning Meow" width="165">
+  <a href="https://chaoli.club/"><img src="docs/assets/chaoli.png" alt="超理论坛" width="235"></a>
+</p>
