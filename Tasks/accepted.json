@@ -1,4 +1,11 @@
 {
   "F-1": "FivePointMonotone.Solutions.Foundation.f1",
-  "RZ-10": "FivePointMonotone.Solutions.Riesz.rz10"
+  "RZ-10": "FivePointMonotone.Solutions.Riesz.rz10",
+  "F-14": "FivePointMonotone.Solutions.Foundation.f14",
+  "G-16": "FivePointMonotone.Solutions.Geometry.g16",
+  "G-21": "FivePointMonotone.Solutions.Geometry.g21",
+  "G-13": "FivePointMonotone.Solutions.Geometry.g13",
+  "F-7": "FivePointMonotone.Solutions.Foundation.f7",
+  "G-14": "FivePointMonotone.Solutions.Geometry.g14",
+  "F-2": "FivePointMonotone.Solutions.Foundation.f2"
 }
