@@ -15,7 +15,7 @@
 | F-7 | [Gram 矩阵与全等](Tasks/Foundation/F-7.md) | 公共定义 | 已验收 · [#6](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/6) |
 | F-8 | [对跖构型的锐能量比较](Tasks/Foundation/F-8.md) | F-1, F-7 | [#7](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7) · [@qq290637843](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7#issuecomment-7461531409) |
 | F-9 | [绝对单调函数的 Taylor 展开](Tasks/Foundation/F-9.md) | 公共定义 | [#8](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8#issuecomment-7461530662) |
-| F-10 | [正半轴完全单调势的严格 Taylor 系数](Tasks/Foundation/F-10.md) | F-9 | [#9](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9) |
+| F-10 | [正半轴完全单调势的严格 Taylor 系数](Tasks/Foundation/F-10.md) | F-9 | [#9](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9#issuecomment-7461603746) |
 | F-11 | [Gram 平方和证书的正确性与唯一等号](Tasks/Foundation/F-11.md) | F-1, F-7 | [#10](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10) |
 | F-12 | [负 Riesz 专用混合四次势](Tasks/Foundation/F-12.md) | F-11 | [#11](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/11) |
 | F-13 | [六阶矩的锐下界](Tasks/Foundation/F-13.md) | F-11 | [#12](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12) |
@@ -39,7 +39,7 @@
 | RZ-17 | [有理核的唯一极小构型](Tasks/Riesz/RZ-17.md) | F-1, F-3, F-12 | [#30](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30) |
 | G-1 | [驻点应力的负方向与三维满张成](Tasks/Geometry/G-1.md) | F-1, G-13 | [#31](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/31) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/31#issuecomment-7461403537) |
 | G-2 | [正重心与秩二应力分解](Tasks/Geometry/G-2.md) | F-1, G-1, G-13 | [#32](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/32) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/32#issuecomment-7461481440) |
-| G-3 | [居中三角形的正重心与三次参数恒等式](Tasks/Geometry/G-3.md) | 公共定义 | [#33](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33) · [@DivergentNonsense](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33#issuecomment-7461302372) |
+| G-3 | [居中三角形的正重心与三次参数恒等式](Tasks/Geometry/G-3.md) | 公共定义 | 已验收 · [#33](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33) |
 | G-4 | [三条固定边的等腰能量比较](Tasks/Geometry/G-4.md) | F-7, G-3, G-15, G-16 | [#34](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/34) |
 | G-5 | [圆心位于三角形内或边界时的镜像归约](Tasks/Geometry/G-5.md) | F-1, F-8, G-3, G-4, G-14, G-17 | [#35](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35) |
 | G-6 | [一固定点镜面的正四棱锥归约](Tasks/Geometry/G-6.md) | F-1, F-2 | [#36](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/36) |
