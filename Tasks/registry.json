@@ -494,14 +494,12 @@
       "sources": [
         "F04"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Foundation/F11.lean",
       "solutionModule": "FivePointMonotone.Solutions.Foundation.F11",
       "delivery": "FivePointMonotone.Solutions.Foundation.f11",
       "issue": 10,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10#issuecomment-7461662972"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10"
     },
     {
       "id": "F-12",
@@ -622,7 +620,7 @@
         "R04",
         "R05"
       ],
-      "status": "statement",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Riesz/RZ3.lean",
       "solutionModule": "FivePointMonotone.Solutions.Riesz.RZ3",
       "delivery": "FivePointMonotone.Solutions.Riesz.rz3",
@@ -1351,12 +1349,14 @@
       "sources": [
         "M04"
       ],
-      "status": "statement",
+      "status": "claimed",
       "solution": "FivePointMonotone/Solutions/Geometry/G18.lean",
       "solutionModule": "FivePointMonotone.Solutions.Geometry.G18",
       "delivery": "FivePointMonotone.Solutions.Geometry.g18",
       "issue": 48,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/48"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/48",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/48#issuecomment-7461847114"
     },
     {
       "id": "G-19",
@@ -1371,12 +1371,14 @@
       "sources": [
         "F10"
       ],
-      "status": "statement",
+      "status": "claimed",
       "solution": "FivePointMonotone/Solutions/Geometry/G19.lean",
       "solutionModule": "FivePointMonotone.Solutions.Geometry.G19",
       "delivery": "FivePointMonotone.Solutions.Geometry.g19",
       "issue": 49,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/49"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/49",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/49#issuecomment-7461835740"
     },
     {
       "id": "G-20",
@@ -1570,12 +1572,14 @@
       "sources": [
         "N08"
       ],
-      "status": "statement",
+      "status": "claimed",
       "solution": "FivePointMonotone/Solutions/Orders/B05.lean",
       "solutionModule": "FivePointMonotone.Solutions.Orders.B05",
       "delivery": "FivePointMonotone.Solutions.Orders.b05",
       "issue": 58,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/58"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/58",
+      "claimedBy": "qq290637843",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/58#issuecomment-7461811119"
     },
     {
       "id": "B06",
