@@ -1,0 +1,25 @@
+name: Lean task acceptance
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          use-mathlib-cache: true
+      - name: Check fixed propositions
+        run: python3 scripts/verify_task.py --all-statements
+      - name: Check submitted proof types and axioms
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: python3 scripts/verify_task.py --submitted-since "$BASE"

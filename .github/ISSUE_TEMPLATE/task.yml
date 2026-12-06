@@ -1,0 +1,32 @@
+name: 任务认领
+description: 登记固定任务编号、认领范围及所用模型
+title: "[任务] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先搜索同编号的 Issue 和 PR。已有 Issue 时在原 Issue 留言认领。
+        登记成功即可开工。重叠范围以最早仍有效的认领为准。
+  - type: input
+    id: task
+    attributes:
+      label: 任务编号
+      placeholder: "例如 B02"
+    validations:
+      required: true
+  - type: input
+    id: scope
+    attributes:
+      label: 认领范围
+      placeholder: "例如整项。B02 内部数据包随整项登记"
+    validations:
+      required: true
+  - type: textarea
+    id: model_versions
+    attributes:
+      label: 模型精确版本与思考强度
+      description: 每个实际使用的模型单独登记名称、版本号或 API 模型 ID、实际思考档位或推理预算。入口没有档位时写「该入口无可配置档位」。全程人工完成时写「未使用大模型」。
+      placeholder: "模型名与版本号或 API ID｜实际思考强度"
+    validations:
+      required: true
+
