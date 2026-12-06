@@ -435,14 +435,12 @@
       "sources": [
         "F09"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Foundation/F8.lean",
       "solutionModule": "FivePointMonotone.Solutions.Foundation.F8",
       "delivery": "FivePointMonotone.Solutions.Foundation.f8",
       "issue": 7,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7",
-      "claimedBy": "qq290637843",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7#issuecomment-7461531409"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7"
     },
     {
       "id": "F-9",
@@ -455,14 +453,12 @@
       "sources": [
         "F02"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Foundation/F9.lean",
       "solutionModule": "FivePointMonotone.Solutions.Foundation.F9",
       "delivery": "FivePointMonotone.Solutions.Foundation.f9",
       "issue": 8,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8#issuecomment-7461530662"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8"
     },
     {
       "id": "F-10",
@@ -500,12 +496,14 @@
       "sources": [
         "F04"
       ],
-      "status": "statement",
+      "status": "claimed",
       "solution": "FivePointMonotone/Solutions/Foundation/F11.lean",
       "solutionModule": "FivePointMonotone.Solutions.Foundation.F11",
       "delivery": "FivePointMonotone.Solutions.Foundation.f11",
       "issue": 10,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10#issuecomment-7461662972"
     },
     {
       "id": "F-12",

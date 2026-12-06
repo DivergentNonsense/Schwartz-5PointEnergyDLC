@@ -13,10 +13,10 @@
 | F-5 | [逐矩接触界](Tasks/Foundation/F-5.md) | F-1, F-2, F-3 | [#4](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/4) |
 | F-6 | [标准族、镜面类与全空间的极小值取得](Tasks/Foundation/F-6.md) | F-1, F-2, F-5 | [#5](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/5) |
 | F-7 | [Gram 矩阵与全等](Tasks/Foundation/F-7.md) | 公共定义 | 已验收 · [#6](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/6) |
-| F-8 | [对跖构型的锐能量比较](Tasks/Foundation/F-8.md) | F-1, F-7 | [#7](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7) · [@qq290637843](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7#issuecomment-7461531409) |
-| F-9 | [绝对单调函数的 Taylor 展开](Tasks/Foundation/F-9.md) | 公共定义 | [#8](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8#issuecomment-7461530662) |
+| F-8 | [对跖构型的锐能量比较](Tasks/Foundation/F-8.md) | F-1, F-7 | 已验收 · [#7](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7) |
+| F-9 | [绝对单调函数的 Taylor 展开](Tasks/Foundation/F-9.md) | 公共定义 | 已验收 · [#8](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8) |
 | F-10 | [正半轴完全单调势的严格 Taylor 系数](Tasks/Foundation/F-10.md) | F-9 | [#9](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9#issuecomment-7461603746) |
-| F-11 | [Gram 平方和证书的正确性与唯一等号](Tasks/Foundation/F-11.md) | F-1, F-7 | [#10](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10) |
+| F-11 | [Gram 平方和证书的正确性与唯一等号](Tasks/Foundation/F-11.md) | F-1, F-7 | [#10](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10#issuecomment-7461662972) |
 | F-12 | [负 Riesz 专用混合四次势](Tasks/Foundation/F-12.md) | F-11 | [#11](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/11) |
 | F-13 | [六阶矩的锐下界](Tasks/Foundation/F-13.md) | F-11 | [#12](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12) |
 | F-14 | [大圆上的五点接触界](Tasks/Foundation/F-14.md) | F-1 | 已验收 · [#13](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/13) |

@@ -1,5 +1,5 @@
 window.MONOTONE_PROGRESS = {
-  "stamp": "2026-12-07T01:27+08:00",
+  "stamp": "2026-12-07T01:31+08:00",
   "groups": [
     {
       "id": "F",
@@ -130,11 +130,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "F-7"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 7,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7",
-      "claimedBy": "qq290637843",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7#issuecomment-7461531409"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7"
     },
     {
       "id": "F-9",
@@ -144,11 +142,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Foundation",
       "card": "Tasks/Foundation/F-9.md",
       "deps": [],
-      "status": "claimed",
+      "status": "complete",
       "issue": 8,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8#issuecomment-7461530662"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8"
     },
     {
       "id": "F-10",
@@ -177,9 +173,11 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "F-7"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 10,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10#issuecomment-7461662972"
     },
     {
       "id": "F-12",
@@ -1027,14 +1025,14 @@ window.MONOTONE_PROGRESS = {
     },
     {
       "login": "dtq1997",
-      "leanLines": 325,
+      "leanLines": 528,
       "isHost": false,
       "profileUrl": "https://github.com/dtq1997",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33800880?v=4"
     },
     {
       "login": "qq290637843",
-      "leanLines": 490,
+      "leanLines": 752,
       "isHost": false,
       "profileUrl": "https://github.com/qq290637843",
       "avatarUrl": "https://avatars.githubusercontent.com/u/52362189?v=4"
