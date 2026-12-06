@@ -45,7 +45,7 @@ def snapshot():
         if len(set(task["deps"])) != len(task["deps"]):
             raise ValueError(f"Repeated dependency for {task['id']}")
         public.append({name: task[name] for name in
-                       ("id", "title", "group", "statement", "module", "card", "deps", "status", "numeric")
+                       ("id", "title", "group", "statement", "module", "card", "deps", "status", "numeric", "issue", "issueUrl")
                        if name in task})
     for key in task_ids:
         walk(key)

@@ -1,10 +1,9 @@
 # 数值实现与复核
 
-从工程根目录执行下列命令。Python 参考程序沿用公开前本地交接包的精确复核实现。输入统一读取 `Tasks/Data/` 和 `Tasks/index.json`。弦序候选枚举在临时目录中生成结果，再与仓库的固定候选表逐项比对。
+从工程根目录运行表中所领任务对应的复核命令。Python 参考程序沿用公开前本地交接包的精确复核实现。输入统一读取 `Tasks/Data/` 和 `Tasks/index.json`。弦序候选枚举在临时目录中生成结果，再与仓库的固定候选表逐项比对。
 
 ```text
 python -m pip install -r reference/numerics/requirements.txt
-python -B reference/numerics/check.py all
 ```
 
 | 任务 | 固定输入 | 参考实现与复核命令 | Lean 交付 |
@@ -18,3 +17,5 @@ python -B reference/numerics/check.py all
 弦序实现参考 [整数约束行](../../FivePointMonotone/Rows.lean)、[Lean 重放程序](../../FivePointMonotone/Replay.lean)及[内核算术样例](../../Bench/KernelExample.lean)。用现有数据调试重放，最终执行 `python scripts/verify_task.py <任务编号>` 核对定理类型和传递公理。
 
 发布材料采用固定证书、参考源码和基准记录。全量弦序见证以这 14 包为发布数据源。
+
+维护者准备发布包时，可用 `python -B reference/numerics/check.py all` 一次复核全部 Python 参考计算。

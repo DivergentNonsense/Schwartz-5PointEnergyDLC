@@ -44,6 +44,12 @@ function leanPath(task) {
   return task.module ? task.module.replaceAll(".", "/") + ".lean" : "";
 }
 
+function issueLink(task) {
+  const link = element("a", "text-link", "认领 Issue #" + task.issue);
+  link.href = task.issueUrl;
+  return link;
+}
+
 function badge(task) {
   return element("span", "tag " + (STATES[task.status] ? task.status : "pending"), STATES[task.status] ?? STATES.pending);
 }
@@ -129,6 +135,7 @@ function setupTasks(initiallyFocused) {
       const row = element("tr");
       const title = element("td");
       title.append(projectLink(task.card, task.title, "task-card-link"));
+      if (task.issueUrl) title.append(document.createTextNode(" · "), issueLink(task));
       if (task.statement) title.append(projectLink(leanPath(task), task.statement, "lean-link"));
       if (Number.isFinite(task.numeric?.witnesses) && Number.isFinite(task.numeric?.claims)) {
         title.append(element("span", "task-numeric-note", fmt(task.numeric.witnesses) + " 份见证 · " + fmt(task.numeric.claims) + " 条弦序"));
@@ -427,6 +434,7 @@ function setupDependencies() {
       const links = element("div", "route-detail-links");
       links.append(projectLink(task.card, "打开任务卡", "text-link"),
         projectLink(leanPath(task), "打开 Lean 题面", "text-link"));
+      if (task.issueUrl) links.append(issueLink(task));
       detail.replaceChildren(relation("直接前置", task.deps), relation("直接使用", users), links);
       detail.hidden = false;
       button.setAttribute("aria-expanded", "true");

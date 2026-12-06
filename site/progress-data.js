@@ -1,5 +1,5 @@
 window.MONOTONE_PROGRESS = {
-  "stamp": "2026-12-07T00:20+08:00",
+  "stamp": "2026-12-07T00:31+08:00",
   "groups": [
     {
       "id": "F",
@@ -43,7 +43,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 1,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/1"
     },
     {
       "id": "F-3",
@@ -55,7 +57,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 2,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/2"
     },
     {
       "id": "F-4",
@@ -67,7 +71,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 3,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/3"
     },
     {
       "id": "F-5",
@@ -81,7 +87,9 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "F-3"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 4,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/4"
     },
     {
       "id": "F-6",
@@ -95,7 +103,9 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "F-5"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 5,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/5"
     },
     {
       "id": "F-7",
@@ -105,7 +115,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Foundation",
       "card": "Tasks/Foundation/F-7.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 6,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/6"
     },
     {
       "id": "F-8",
@@ -118,7 +130,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "F-7"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 7,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/7"
     },
     {
       "id": "F-9",
@@ -128,7 +142,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Foundation",
       "card": "Tasks/Foundation/F-9.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 8,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/8"
     },
     {
       "id": "F-10",
@@ -140,7 +156,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-9"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 9,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9"
     },
     {
       "id": "F-11",
@@ -153,7 +171,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "F-7"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 10,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/10"
     },
     {
       "id": "F-12",
@@ -165,7 +185,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 11,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/11"
     },
     {
       "id": "F-13",
@@ -177,7 +199,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 12,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12"
     },
     {
       "id": "F-14",
@@ -189,7 +213,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 13,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/13"
     },
     {
       "id": "RZ-1",
@@ -203,7 +229,9 @@ window.MONOTONE_PROGRESS = {
         "G-2",
         "G-13"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 14,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14"
     },
     {
       "id": "RZ-2",
@@ -218,7 +246,9 @@ window.MONOTONE_PROGRESS = {
         "G-2",
         "G-5"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 15,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15"
     },
     {
       "id": "RZ-3",
@@ -230,7 +260,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "RZ-10"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 16,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/16"
     },
     {
       "id": "RZ-4",
@@ -246,7 +278,9 @@ window.MONOTONE_PROGRESS = {
         "RZ-10",
         "RZ-11"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 17,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17"
     },
     {
       "id": "RZ-5",
@@ -261,7 +295,9 @@ window.MONOTONE_PROGRESS = {
         "RZ-13",
         "RZ-14"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 18,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18"
     },
     {
       "id": "RZ-6",
@@ -271,7 +307,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-6.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 19,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/19"
     },
     {
       "id": "RZ-7",
@@ -287,7 +325,9 @@ window.MONOTONE_PROGRESS = {
         "RZ-10",
         "RZ-15"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 20,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20"
     },
     {
       "id": "RZ-8",
@@ -306,7 +346,9 @@ window.MONOTONE_PROGRESS = {
         "RZ-7",
         "RZ-16"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 21,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21"
     },
     {
       "id": "RZ-9",
@@ -319,7 +361,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "RZ-17"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 22,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22"
     },
     {
       "id": "RZ-10",
@@ -329,7 +373,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-10.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 23,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/23"
     },
     {
       "id": "RZ-11",
@@ -339,7 +385,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-11.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 24,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/24"
     },
     {
       "id": "RZ-12",
@@ -349,7 +397,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-12.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 25,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/25"
     },
     {
       "id": "RZ-13",
@@ -363,7 +413,9 @@ window.MONOTONE_PROGRESS = {
         "RZ-10",
         "RZ-12"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 26,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26"
     },
     {
       "id": "RZ-14",
@@ -378,7 +430,9 @@ window.MONOTONE_PROGRESS = {
         "RZ-12",
         "RZ-13"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 27,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27"
     },
     {
       "id": "RZ-15",
@@ -390,7 +444,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "RZ-10"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 28,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/28"
     },
     {
       "id": "RZ-16",
@@ -402,7 +458,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "RZ-3"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 29,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29"
     },
     {
       "id": "RZ-17",
@@ -416,7 +474,9 @@ window.MONOTONE_PROGRESS = {
         "F-3",
         "F-12"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 30,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30"
     },
     {
       "id": "G-1",
@@ -429,7 +489,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "G-13"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 31,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/31"
     },
     {
       "id": "G-2",
@@ -443,7 +505,9 @@ window.MONOTONE_PROGRESS = {
         "G-1",
         "G-13"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 32,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/32"
     },
     {
       "id": "G-3",
@@ -453,7 +517,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Geometry",
       "card": "Tasks/Geometry/G-3.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 33,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33"
     },
     {
       "id": "G-4",
@@ -468,7 +534,9 @@ window.MONOTONE_PROGRESS = {
         "G-15",
         "G-16"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 34,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/34"
     },
     {
       "id": "G-5",
@@ -485,7 +553,9 @@ window.MONOTONE_PROGRESS = {
         "G-14",
         "G-17"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 35,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35"
     },
     {
       "id": "G-6",
@@ -498,7 +568,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "F-2"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 36,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/36"
     },
     {
       "id": "G-7",
@@ -512,7 +584,9 @@ window.MONOTONE_PROGRESS = {
         "G-14",
         "G-18"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 37,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/37"
     },
     {
       "id": "G-8",
@@ -534,7 +608,9 @@ window.MONOTONE_PROGRESS = {
         "G-7",
         "G-19"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 38,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38"
     },
     {
       "id": "G-9",
@@ -548,7 +624,9 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "G-8"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 39,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/39"
     },
     {
       "id": "G-10",
@@ -568,7 +646,9 @@ window.MONOTONE_PROGRESS = {
         "G-20",
         "G-21"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 40,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/40"
     },
     {
       "id": "G-11",
@@ -580,7 +660,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "G-9"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 41,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/41"
     },
     {
       "id": "G-12",
@@ -596,7 +678,9 @@ window.MONOTONE_PROGRESS = {
         "F-7",
         "G-8"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 42,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/42"
     },
     {
       "id": "G-13",
@@ -608,7 +692,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 43,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/43"
     },
     {
       "id": "G-14",
@@ -620,7 +706,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 44,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/44"
     },
     {
       "id": "G-15",
@@ -632,7 +720,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "G-3"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 45,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45"
     },
     {
       "id": "G-16",
@@ -642,7 +732,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Geometry",
       "card": "Tasks/Geometry/G-16.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 46,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/46"
     },
     {
       "id": "G-17",
@@ -657,7 +749,9 @@ window.MONOTONE_PROGRESS = {
         "G-15",
         "G-16"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 47,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/47"
     },
     {
       "id": "G-18",
@@ -670,7 +764,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "G-14"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 48,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/48"
     },
     {
       "id": "G-19",
@@ -682,7 +778,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 49,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/49"
     },
     {
       "id": "G-20",
@@ -696,7 +794,9 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "G-8"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 50,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/50"
     },
     {
       "id": "G-21",
@@ -706,7 +806,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Geometry",
       "card": "Tasks/Geometry/G-21.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 51,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/51"
     },
     {
       "id": "B01",
@@ -716,7 +818,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Orders",
       "card": "Tasks/Orders/B01.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 52,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/52"
     },
     {
       "id": "B02",
@@ -730,7 +834,9 @@ window.MONOTONE_PROGRESS = {
       "numeric": {
         "witnesses": 1731,
         "claims": 15850
-      }
+      },
+      "issue": 53,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/53"
     },
     {
       "id": "B03",
@@ -747,7 +853,9 @@ window.MONOTONE_PROGRESS = {
         "G-12",
         "G-13"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 54,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/54"
     },
     {
       "id": "B04",
@@ -763,7 +871,9 @@ window.MONOTONE_PROGRESS = {
         "F-13",
         "G-11"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 55,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/55"
     },
     {
       "id": "B07",
@@ -773,7 +883,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Lifts",
       "card": "Tasks/Orders/B07.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 56,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/56"
     },
     {
       "id": "B08",
@@ -791,7 +903,9 @@ window.MONOTONE_PROGRESS = {
         "G-11",
         "G-12"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 57,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/57"
     },
     {
       "id": "B05",
@@ -801,7 +915,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Orders",
       "card": "Tasks/Orders/B05.md",
       "deps": [],
-      "status": "statement"
+      "status": "statement",
+      "issue": 58,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/58"
     },
     {
       "id": "B06",
@@ -814,7 +930,9 @@ window.MONOTONE_PROGRESS = {
         "B01",
         "B02"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 59,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/59"
     },
     {
       "id": "M-1",
@@ -832,7 +950,9 @@ window.MONOTONE_PROGRESS = {
         "F-9",
         "M-3"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 60,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/60"
     },
     {
       "id": "M-2",
@@ -845,7 +965,9 @@ window.MONOTONE_PROGRESS = {
         "F-10",
         "M-3"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 61,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/61"
     },
     {
       "id": "M-3",
@@ -869,7 +991,9 @@ window.MONOTONE_PROGRESS = {
         "B07",
         "B08"
       ],
-      "status": "statement"
+      "status": "statement",
+      "issue": 62,
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/62"
     }
   ],
   "contributors": [

@@ -221,6 +221,16 @@ for row in rows:
 ids={r["id"] for r in rows}
 assert len(ids)==len(rows)
 assert all(set(r["deps"])<=ids and r["id"] not in r["deps"] for r in rows)
+issue_file=tasks/"issues.json"
+issue_numbers=json.loads(issue_file.read_text(encoding="utf-8")) if issue_file.is_file() else {}
+assert set(issue_numbers)<=ids
+assert all(type(number) is int and number>0 for number in issue_numbers.values())
+assert len(set(issue_numbers.values()))==len(issue_numbers)
+for row in rows:
+    if row["id"] in issue_numbers:
+        number=issue_numbers[row["id"]]
+        row["issue"]=number
+        row["issueUrl"]=f"https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/{number}"
 visited=set()
 visiting=set()
 deps={t["id"]:t["deps"] for t in rows}
@@ -242,11 +252,17 @@ assert set().union(*(set(t["sources"]) for t in rows))==source_ids
 registry=dict(schemaVersion=1,sourceCount=len(crosswalk),sourceMap=crosswalk,groups=groups,tasks=rows,
               milestones=[dict(id="integer-replay",title="外部精确证书与本地 Lean 原生弦序重放",status="passed")])
 (tasks/"registry.json").write_text(json.dumps(registry,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-guide=["# 本地任务索引","",
-       f"自包含说明的 **{len(source_ids)} 个编号证明节**已映射到 **{len(rows)} 张独立认领卡**。B02 统一认领，内部沿用 14 个数据重放批次。当前状态为本地待交付题面。",
+guide=["# 众包任务索引","",
+       f"自包含说明的 **{len(source_ids)} 个编号证明节**对应 **{len(rows)} 张任务卡**。B02 统一认领，内部沿用 14 个数据重放批次。",
        "", "[自包含形式化说明](docs/自包含形式化说明.md) · [证明节与任务对应](docs/证明节与任务对应.md) · [工作量复核](docs/任务工作量复核.md) · [认领与验收](CONTRIBUTING.md)",
-       "", "| 编号 | 任务卡 | 直接依赖 |", "| --- | --- | --- |"]
-guide.extend(f"| {t['id']} | [{t['title']}]({t['card']}) | {', '.join(t['deps']) or '公共定义'} |" for t in rows)
+       "", "| 编号 | 任务卡 | 直接依赖 | 认领 |", "| --- | --- | --- | --- |"]
+for task in rows:
+    claim="已验收" if task["status"]=="complete" else "待开放"
+    if "issue" in task:
+        link=f"[#{task['issue']}]({task['issueUrl']})"
+        claim=f"已验收 · {link}" if task["status"]=="complete" else link
+    guide.append(f"| {task['id']} | [{task['title']}]({task['card']}) | "
+                 f"{', '.join(task['deps']) or '公共定义'} | {claim} |")
 (root/"TASKS.md").write_text("\n".join(guide)+"\n",encoding="utf-8")
 cross=["# 证明节与任务对应","",f"覆盖 {len(crosswalk)} 个原编号证明节。每个可独立认领的交付见 [任务索引](../TASKS.md)。","",
        "| 原编号 | 任务卡 |","| --- | --- |"]
