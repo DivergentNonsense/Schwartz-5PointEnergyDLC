@@ -473,14 +473,12 @@
       "sources": [
         "F02"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Foundation/F10.lean",
       "solutionModule": "FivePointMonotone.Solutions.Foundation.F10",
       "delivery": "FivePointMonotone.Solutions.Foundation.f10",
       "issue": 9,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9#issuecomment-7461603746"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9"
     },
     {
       "id": "F-11",
@@ -919,14 +917,12 @@
       "sources": [
         "R27"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Riesz/RZ16.lean",
       "solutionModule": "FivePointMonotone.Solutions.Riesz.RZ16",
       "delivery": "FivePointMonotone.Solutions.Riesz.rz16",
       "issue": 29,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29",
-      "claimedBy": "Fenyutanchan",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29#issuecomment-7461554127"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29"
     },
     {
       "id": "RZ-17",
@@ -1290,12 +1286,14 @@
       "sources": [
         "C03"
       ],
-      "status": "statement",
+      "status": "claimed",
       "solution": "FivePointMonotone/Solutions/Geometry/G15.lean",
       "solutionModule": "FivePointMonotone.Solutions.Geometry.G15",
       "delivery": "FivePointMonotone.Solutions.Geometry.g15",
       "issue": 45,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45",
+      "claimedBy": "DivergentNonsense",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45#issuecomment-7461687758"
     },
     {
       "id": "G-16",

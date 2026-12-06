@@ -1,5 +1,5 @@
 window.MONOTONE_PROGRESS = {
-  "stamp": "2026-12-07T01:31+08:00",
+  "stamp": "2026-12-07T01:33+08:00",
   "groups": [
     {
       "id": "F",
@@ -156,11 +156,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-9"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 9,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9#issuecomment-7461603746"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/9"
     },
     {
       "id": "F-11",
@@ -462,11 +460,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "RZ-3"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 29,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29",
-      "claimedBy": "Fenyutanchan",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29#issuecomment-7461554127"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29"
     },
     {
       "id": "RZ-17",
@@ -730,9 +726,11 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "G-3"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 45,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45",
+      "claimedBy": "DivergentNonsense",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45#issuecomment-7461687758"
     },
     {
       "id": "G-16",
@@ -1018,14 +1016,14 @@ window.MONOTONE_PROGRESS = {
     },
     {
       "login": "Fenyutanchan",
-      "leanLines": 822,
+      "leanLines": 1080,
       "isHost": false,
       "profileUrl": "https://github.com/Fenyutanchan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32387646?v=4"
     },
     {
       "login": "dtq1997",
-      "leanLines": 528,
+      "leanLines": 666,
       "isHost": false,
       "profileUrl": "https://github.com/dtq1997",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33800880?v=4"
