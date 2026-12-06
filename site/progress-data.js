@@ -1,5 +1,5 @@
 window.MONOTONE_PROGRESS = {
-  "stamp": "2026-12-07T00:31+08:00",
+  "stamp": "2026-12-07T01:08+08:00",
   "groups": [
     {
       "id": "F",
@@ -115,9 +115,11 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Foundation",
       "card": "Tasks/Foundation/F-7.md",
       "deps": [],
-      "status": "statement",
+      "status": "claimed",
       "issue": 6,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/6"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/6",
+      "claimedBy": "qq290637843",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/6#issuecomment-7461105658"
     },
     {
       "id": "F-8",
@@ -213,9 +215,11 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 13,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/13"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/13",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/13#issuecomment-7460939462"
     },
     {
       "id": "RZ-1",
@@ -373,7 +377,7 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-10.md",
       "deps": [],
-      "status": "statement",
+      "status": "complete",
       "issue": 23,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/23"
     },
@@ -517,9 +521,11 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Geometry",
       "card": "Tasks/Geometry/G-3.md",
       "deps": [],
-      "status": "statement",
+      "status": "claimed",
       "issue": 33,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33",
+      "claimedBy": "DivergentNonsense",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33#issuecomment-7461302372"
     },
     {
       "id": "G-4",
@@ -692,9 +698,11 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 43,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/43"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/43",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/43#issuecomment-7461312653"
     },
     {
       "id": "G-14",
@@ -732,9 +740,11 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Geometry",
       "card": "Tasks/Geometry/G-16.md",
       "deps": [],
-      "status": "statement",
+      "status": "claimed",
       "issue": 46,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/46"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/46",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/46#issuecomment-7461123200"
     },
     {
       "id": "G-17",
@@ -806,9 +816,11 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Geometry",
       "card": "Tasks/Geometry/G-21.md",
       "deps": [],
-      "status": "statement",
+      "status": "claimed",
       "issue": 51,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/51"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/51",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/51#issuecomment-7461206888"
     },
     {
       "id": "B01",
@@ -1003,6 +1015,13 @@ window.MONOTONE_PROGRESS = {
       "isHost": true,
       "profileUrl": "https://github.com/Phat-137",
       "avatarUrl": "https://avatars.githubusercontent.com/u/59987735?v=4"
+    },
+    {
+      "login": "Fenyutanchan",
+      "leanLines": 229,
+      "isHost": false,
+      "profileUrl": "https://github.com/Fenyutanchan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32387646?v=4"
     }
   ],
   "sourceCount": 78

@@ -47,6 +47,14 @@ python scripts/verify_task.py F-7 --statement
 认领数值任务时，按该任务卡选用固定证书和对应复核命令，再在 Lean 中交付指定定理。B02 的单包及全量重放入口见 B02 任务卡。[数值实现与复核](reference/numerics/README.md)
 
 
+## GitHub Actions 云端验收
+
+1. 从自己的 fork 向本仓库的 `main` 提交 PR，并在 PR 说明中链接任务 Issue 和认领留言。
+2. 打开 PR 的 **Checks**，点击 **Lean task acceptance**。GitHub 在提交 PR 或向同一分支推送新提交后自动运行，检查固定题面，以及本次交付的定理类型和传递公理。
+3. 提交者查看最新提交的结果。出现 **Queued** 时等待 GitHub 分配运行器，各 PR 可以并行。检查失败时，打开失败步骤查看日志，在同一分支推送修正。检查通过后提交维护者审阅。
+
+仓库仅对新注册 GitHub 用户的首次投稿启用运行审批。如果 PR 显示等待批准，请在 PR 中提醒维护者。B02 的证书重放由 B02 认领者按任务卡执行。
+
 ## 项目归属
 
 本项目是[超理论坛](https://chaoli.club/) **Lean Learning Meow 大语言模型众包形式化企划**的一部分。

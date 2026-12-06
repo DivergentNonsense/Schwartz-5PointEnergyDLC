@@ -223,7 +223,10 @@ assert len(ids)==len(rows)
 assert all(set(r["deps"])<=ids and r["id"] not in r["deps"] for r in rows)
 issue_file=tasks/"issues.json"
 issue_numbers=json.loads(issue_file.read_text(encoding="utf-8")) if issue_file.is_file() else {}
+claims_file=tasks/"claims.json"
+claims=json.loads(claims_file.read_text(encoding="utf-8")) if claims_file.is_file() else {}
 assert set(issue_numbers)<=ids
+assert set(claims)<=set(issue_numbers)
 assert all(type(number) is int and number>0 for number in issue_numbers.values())
 assert len(set(issue_numbers.values()))==len(issue_numbers)
 for row in rows:
@@ -231,6 +234,12 @@ for row in rows:
         number=issue_numbers[row["id"]]
         row["issue"]=number
         row["issueUrl"]=f"https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/{number}"
+    if row["id"] in claims and row["status"]!="complete":
+        claim=claims[row["id"]]
+        assert claim["url"].startswith(row["issueUrl"]+"#issuecomment-")
+        row["status"]="claimed"
+        row["claimedBy"]=claim["login"]
+        row["claimUrl"]=claim["url"]
 visited=set()
 visiting=set()
 deps={t["id"]:t["deps"] for t in rows}
@@ -261,6 +270,8 @@ for task in rows:
     if "issue" in task:
         link=f"[#{task['issue']}]({task['issueUrl']})"
         claim=f"已验收 · {link}" if task["status"]=="complete" else link
+        if task["status"]=="claimed":
+            claim=f"{link} · [@{task['claimedBy']}]({task['claimUrl']})"
     guide.append(f"| {task['id']} | [{task['title']}]({task['card']}) | "
                  f"{', '.join(task['deps']) or '公共定义'} | {claim} |")
 (root/"TASKS.md").write_text("\n".join(guide)+"\n",encoding="utf-8")
