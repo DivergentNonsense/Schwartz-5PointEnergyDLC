@@ -1,0 +1,15 @@
+import FivePointMonotone.Solutions.Foundation.GramCrossMatrix
+import FivePointMonotone.Solutions.Foundation.F13Rows
+
+namespace FivePointMonotone.Solutions.Foundation
+noncomputable section
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+gram_matrix_row q6Cross94 from q6Row94
+gram_matrix_row q6Cross110 from q6Row110
+gram_matrix_row q6Cross111 from q6Row111
+gram_matrix_row q6Cross112 from q6Row112
+
+end
+end FivePointMonotone.Solutions.Foundation

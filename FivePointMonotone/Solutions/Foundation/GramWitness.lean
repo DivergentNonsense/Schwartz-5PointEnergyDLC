@@ -156,8 +156,7 @@ abbrev component := crossP
 def matrixBand (v : Vec) (i : Fin 10) : Expr := fsum fun j : Fin 10 =>
   .mul (component v j) (crossDot (edgeAt i) (edgeAt j))
 abbrev matrixFactor := fac
-abbrev matrixCore (v : Vec) : Expr := fsum fun i : Fin 10 =>
-  .mul (component v i) (matrixBand v i)
+abbrev matrixCore (v : Vec) : Expr := fsum fun i : Fin 10 => .mul (component v i) (matrixBand v i)
 
 theorem eval_cross_factored (g : GramEntries) (w : Int) (fs : List Bool) (v : Vec) :
     eval g (rowPoly (.cross w fs v)) = eval g (.mul (matrixFactor fs) (matrixCore v)) := by

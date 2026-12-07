@@ -1,0 +1,10 @@
+import FivePointMonotone.Solutions.Foundation.F13ScalarTools
+
+namespace FivePointMonotone.Solutions.Foundation.LowGram
+
+gram_factored_square_row q6Scalar29 from q6Row29
+gram_factored_square_row q6Scalar30 from q6Row30
+gram_factored_square_row q6Scalar31 from q6Row31
+gram_factored_square_row q6Scalar32 from q6Row32
+gram_factored_square_row q6Scalar33 from q6Row33
+end FivePointMonotone.Solutions.Foundation.LowGram

@@ -1,0 +1,15 @@
+import FivePointMonotone.Solutions.Foundation.F13ScalarTools
+
+namespace FivePointMonotone.Solutions.Foundation.LowGram
+noncomputable section
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+
+gram_factored_square_row q6Scalar53 from q6Row53
+gram_factored_square_row q6Scalar54 from q6Row54
+gram_factored_square_row q6Scalar55 from q6Row55
+gram_factored_square_row q6Scalar56 from q6Row56
+gram_factored_square_row q6Scalar57 from q6Row57
+
+end
+end FivePointMonotone.Solutions.Foundation.LowGram

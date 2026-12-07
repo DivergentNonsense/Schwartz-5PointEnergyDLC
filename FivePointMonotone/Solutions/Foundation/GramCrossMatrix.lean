@@ -76,5 +76,4 @@ elab "gram_matrix_row " out:ident " from " row:ident : command => do
     rw [show eval g (rowPoly $row) = eval g (.mul (matrixFactor (factors $row)) $e) from
       eval_cross_factored g _ _ _]
     exact product $hf $h $hp g))
-
 end FivePointMonotone.Solutions.Foundation.GramCrossMatrix

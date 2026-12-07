@@ -69,14 +69,16 @@ open Lean Elab Command GramWitness GramOrbitCheck
 
 /-- Replay the weighted sum bottom up. After each step, the next kernel check
     starts from closed polynomials, so it does not re-expand previous rows. -/
-elab "gram_sum_rows " out:ident " from " "[" rows:ident,* "]" : command => do
+def emptyRows : List (Row × Poly) := []
+def initialSum : Poly := .num 0
+def initialSum_rows := emptyRows
+theorem initialSum_spec : SumSpec initialSum_rows initialSum := emptySum
+
+elab "gram_sum_rows " out:ident " from " "[" rows:ident,* "]" " after " t:ident : command => do
   let name (s : String) := mkIdent (out.getId.appendAfter s)
-  let mut pairs := name "_nil"
-  let mut total := name "_zero"
-  let mut spec := name "_empty"
-  elabCommand (← `(private def $pairs : List (Row × Poly) := []))
-  elabCommand (← `(private def $total : Poly := .num 0))
-  elabCommand (← `(private theorem $spec : SumSpec $pairs $total := emptySum))
+  let mut pairs := mkIdent (t.getId.appendAfter "_rows")
+  let mut total := t
+  let mut spec := mkIdent (t.getId.appendAfter "_spec")
   for row in rows.getElems.reverse do
     let base := "_" ++ row.getId.toString
     let p := name (base ++ "_p")
@@ -98,5 +100,15 @@ elab "gram_sum_rows " out:ident " from " "[" rows:ident,* "]" : command => do
   elabCommand (← `(def $publicRows : List (Row × Poly) := $pairs))
   elabCommand (← `(def $out : Poly := $total))
   elabCommand (← `(theorem $publicSpec : SumSpec $publicRows $out := $spec))
+
+end FivePointMonotone.Solutions.Foundation.GramAssembly
+
+namespace FivePointMonotone.Solutions.Foundation.GramAssembly
+open Lean Elab Command
+
+/-- Start a new sum when no preceding block is supplied. -/
+elab "gram_sum_rows " out:ident " from " "[" rows:ident,* "]" : command => do
+  let start := mkIdent ``initialSum
+  elabCommand (← `(gram_sum_rows $out from [$rows,*] after $start))
 
 end FivePointMonotone.Solutions.Foundation.GramAssembly
