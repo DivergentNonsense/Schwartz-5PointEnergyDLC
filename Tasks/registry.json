@@ -331,14 +331,12 @@
       "sources": [
         "F04"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Foundation/F3.lean",
       "solutionModule": "FivePointMonotone.Solutions.Foundation.F3",
       "delivery": "FivePointMonotone.Solutions.Foundation.f3",
       "issue": 2,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/2",
-      "claimedBy": "DivergentNonsense",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/2#issuecomment-7462077927"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/2"
     },
     {
       "id": "F-4",
@@ -1269,14 +1267,12 @@
         "G08",
         "N01"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Geometry/G12.lean",
       "solutionModule": "FivePointMonotone.Solutions.Geometry.G12",
       "delivery": "FivePointMonotone.Solutions.Geometry.g12",
       "issue": 42,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/42",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/42#issuecomment-7465086602",
       "conditional": {
         "delivery": "FivePointMonotone.Solutions.Geometry.g12_conditional",
         "requires": [
