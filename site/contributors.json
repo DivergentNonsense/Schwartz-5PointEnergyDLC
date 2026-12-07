@@ -8,7 +8,7 @@
   },
   {
     "login": "Fenyutanchan",
-    "leanLines": 2479,
+    "leanLines": 5017,
     "isHost": false,
     "profileUrl": "https://github.com/Fenyutanchan",
     "avatarUrl": "https://avatars.githubusercontent.com/u/32387646?v=4"
@@ -33,5 +33,12 @@
     "isHost": false,
     "profileUrl": "https://github.com/DivergentNonsense",
     "avatarUrl": "https://avatars.githubusercontent.com/u/40524687?v=4"
+  },
+  {
+    "login": "txia36079-bot",
+    "leanLines": 734,
+    "isHost": false,
+    "profileUrl": "https://github.com/txia36079-bot",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/363140730?v=4"
   }
 ]

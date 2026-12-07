@@ -28,5 +28,9 @@
   "F-6": "FivePointMonotone.Solutions.Foundation.f6",
   "RZ-6": "FivePointMonotone.Solutions.Riesz.rz6",
   "F-5": "FivePointMonotone.Solutions.Foundation.f5",
-  "F-4": "FivePointMonotone.Solutions.Foundation.f4"
+  "F-4": "FivePointMonotone.Solutions.Foundation.f4",
+  "B07": "FivePointMonotone.Solutions.Orders.b07",
+  "G-7": "FivePointMonotone.Solutions.Geometry.g7",
+  "G-4": "FivePointMonotone.Solutions.Geometry.g4",
+  "G-17": "FivePointMonotone.Solutions.Geometry.g17"
 }
