@@ -1,5 +1,5 @@
 window.MONOTONE_PROGRESS = {
-  "stamp": "2026-12-07T01:47+08:00",
+  "stamp": "2026-12-07T09:25+08:00",
   "groups": [
     {
       "id": "F",
@@ -57,9 +57,11 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 2,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/2"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/2",
+      "claimedBy": "DivergentNonsense",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/2#issuecomment-7462077927"
     },
     {
       "id": "F-4",
@@ -71,7 +73,7 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement",
+      "status": "complete",
       "issue": 3,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/3"
     },
@@ -87,7 +89,7 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "F-3"
       ],
-      "status": "statement",
+      "status": "complete",
       "issue": 4,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/4"
     },
@@ -103,7 +105,7 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "F-5"
       ],
-      "status": "statement",
+      "status": "complete",
       "issue": 5,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/5"
     },
@@ -185,7 +187,7 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement",
+      "status": "complete",
       "issue": 11,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/11"
     },
@@ -199,9 +201,11 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-11"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 12,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12",
+      "claimedBy": "DivergentNonsense",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12#issuecomment-7462098538"
     },
     {
       "id": "F-14",
@@ -229,9 +233,11 @@ window.MONOTONE_PROGRESS = {
         "G-2",
         "G-13"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 14,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14#issuecomment-7462274645"
     },
     {
       "id": "RZ-2",
@@ -246,9 +252,11 @@ window.MONOTONE_PROGRESS = {
         "G-2",
         "G-5"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 15,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15#issuecomment-7463583043"
     },
     {
       "id": "RZ-3",
@@ -278,9 +286,11 @@ window.MONOTONE_PROGRESS = {
         "RZ-10",
         "RZ-11"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 17,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17#issuecomment-7462740529"
     },
     {
       "id": "RZ-5",
@@ -295,9 +305,11 @@ window.MONOTONE_PROGRESS = {
         "RZ-13",
         "RZ-14"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 18,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18#issuecomment-7463113911"
     },
     {
       "id": "RZ-6",
@@ -307,7 +319,7 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-6.md",
       "deps": [],
-      "status": "statement",
+      "status": "complete",
       "issue": 19,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/19"
     },
@@ -325,9 +337,11 @@ window.MONOTONE_PROGRESS = {
         "RZ-10",
         "RZ-15"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 20,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20#issuecomment-7463263587"
     },
     {
       "id": "RZ-8",
@@ -346,9 +360,11 @@ window.MONOTONE_PROGRESS = {
         "RZ-7",
         "RZ-16"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 21,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21#issuecomment-7464328858"
     },
     {
       "id": "RZ-9",
@@ -361,9 +377,11 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "RZ-17"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 22,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22#issuecomment-7463968057"
     },
     {
       "id": "RZ-10",
@@ -385,7 +403,7 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-11.md",
       "deps": [],
-      "status": "statement",
+      "status": "complete",
       "issue": 24,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/24"
     },
@@ -397,7 +415,7 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Riesz",
       "card": "Tasks/Riesz/RZ-12.md",
       "deps": [],
-      "status": "statement",
+      "status": "complete",
       "issue": 25,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/25"
     },
@@ -413,9 +431,11 @@ window.MONOTONE_PROGRESS = {
         "RZ-10",
         "RZ-12"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 26,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26#issuecomment-7462818223"
     },
     {
       "id": "RZ-14",
@@ -430,9 +450,11 @@ window.MONOTONE_PROGRESS = {
         "RZ-12",
         "RZ-13"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 27,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27#issuecomment-7463010319"
     },
     {
       "id": "RZ-15",
@@ -444,7 +466,7 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "RZ-10"
       ],
-      "status": "statement",
+      "status": "complete",
       "issue": 28,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/28"
     },
@@ -474,9 +496,11 @@ window.MONOTONE_PROGRESS = {
         "F-3",
         "F-12"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 30,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30#issuecomment-7463855502"
     },
     {
       "id": "G-1",
@@ -489,11 +513,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "G-13"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 31,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/31",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/31#issuecomment-7461403537"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/31"
     },
     {
       "id": "G-2",
@@ -538,9 +560,11 @@ window.MONOTONE_PROGRESS = {
         "G-15",
         "G-16"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 34,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/34"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/34",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/34#issuecomment-7462540775"
     },
     {
       "id": "G-5",
@@ -557,9 +581,11 @@ window.MONOTONE_PROGRESS = {
         "G-14",
         "G-17"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 35,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35#issuecomment-7463157744"
     },
     {
       "id": "G-6",
@@ -572,7 +598,7 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "F-2"
       ],
-      "status": "statement",
+      "status": "complete",
       "issue": 36,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/36"
     },
@@ -588,9 +614,11 @@ window.MONOTONE_PROGRESS = {
         "G-14",
         "G-18"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 37,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/37"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/37",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/37#issuecomment-7462158855"
     },
     {
       "id": "G-8",
@@ -612,9 +640,11 @@ window.MONOTONE_PROGRESS = {
         "G-7",
         "G-19"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 38,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38#issuecomment-7464562738"
     },
     {
       "id": "G-9",
@@ -628,9 +658,11 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "G-8"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 39,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/39"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/39",
+      "claimedBy": "qq290637843",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/39#issuecomment-7464970861"
     },
     {
       "id": "G-10",
@@ -650,9 +682,11 @@ window.MONOTONE_PROGRESS = {
         "G-20",
         "G-21"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 40,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/40"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/40",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/40#issuecomment-7465286270"
     },
     {
       "id": "G-11",
@@ -664,9 +698,11 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "G-9"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 41,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/41"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/41",
+      "claimedBy": "qq290637843",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/41#issuecomment-7465203373"
     },
     {
       "id": "G-12",
@@ -682,9 +718,11 @@ window.MONOTONE_PROGRESS = {
         "F-7",
         "G-8"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 42,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/42"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/42",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/42#issuecomment-7465086602"
     },
     {
       "id": "G-13",
@@ -724,11 +762,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "G-3"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 45,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45",
-      "claimedBy": "DivergentNonsense",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45#issuecomment-7461687758"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/45"
     },
     {
       "id": "G-16",
@@ -755,9 +791,11 @@ window.MONOTONE_PROGRESS = {
         "G-15",
         "G-16"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 47,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/47"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/47",
+      "claimedBy": "Fenyutanchan",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/47#issuecomment-7462930546"
     },
     {
       "id": "G-18",
@@ -770,11 +808,9 @@ window.MONOTONE_PROGRESS = {
         "F-1",
         "G-14"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 48,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/48",
-      "claimedBy": "Fenyutanchan",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/48#issuecomment-7461847114"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/48"
     },
     {
       "id": "G-19",
@@ -786,11 +822,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "F-1"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 49,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/49",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/49#issuecomment-7461835740"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/49"
     },
     {
       "id": "G-20",
@@ -804,9 +838,11 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "G-8"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 50,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/50"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/50",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/50#issuecomment-7464896055"
     },
     {
       "id": "G-21",
@@ -828,9 +864,11 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Orders",
       "card": "Tasks/Orders/B01.md",
       "deps": [],
-      "status": "statement",
+      "status": "claimed",
       "issue": 52,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/52"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/52",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/52#issuecomment-7466340056"
     },
     {
       "id": "B02",
@@ -840,13 +878,15 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Coverage",
       "card": "Tasks/Orders/B02.md",
       "deps": [],
-      "status": "statement",
+      "status": "claimed",
       "numeric": {
         "witnesses": 1731,
         "claims": 15850
       },
       "issue": 53,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/53"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/53",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/53#issuecomment-7466898315"
     },
     {
       "id": "B03",
@@ -863,9 +903,11 @@ window.MONOTONE_PROGRESS = {
         "G-12",
         "G-13"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 54,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/54"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/54",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/54#issuecomment-7465408120"
     },
     {
       "id": "B04",
@@ -881,9 +923,11 @@ window.MONOTONE_PROGRESS = {
         "F-13",
         "G-11"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 55,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/55"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/55",
+      "claimedBy": "qq290637843",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/55#issuecomment-7465456672"
     },
     {
       "id": "B07",
@@ -915,9 +959,11 @@ window.MONOTONE_PROGRESS = {
         "G-11",
         "G-12"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 57,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/57"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/57",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/57#issuecomment-7465707711"
     },
     {
       "id": "B05",
@@ -927,11 +973,9 @@ window.MONOTONE_PROGRESS = {
       "module": "FivePointMonotone.TaskStatements.Orders",
       "card": "Tasks/Orders/B05.md",
       "deps": [],
-      "status": "claimed",
+      "status": "complete",
       "issue": 58,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/58",
-      "claimedBy": "qq290637843",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/58#issuecomment-7461811119"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/58"
     },
     {
       "id": "B06",
@@ -944,9 +988,11 @@ window.MONOTONE_PROGRESS = {
         "B01",
         "B02"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 59,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/59"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/59",
+      "claimedBy": "qq290637843",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/59#issuecomment-7466562169"
     },
     {
       "id": "M-1",
@@ -964,9 +1010,11 @@ window.MONOTONE_PROGRESS = {
         "F-9",
         "M-3"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 60,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/60"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/60",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/60#issuecomment-7465623888"
     },
     {
       "id": "M-2",
@@ -979,9 +1027,11 @@ window.MONOTONE_PROGRESS = {
         "F-10",
         "M-3"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 61,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/61"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/61",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/61#issuecomment-7465675459"
     },
     {
       "id": "M-3",
@@ -1005,9 +1055,11 @@ window.MONOTONE_PROGRESS = {
         "B07",
         "B08"
       ],
-      "status": "statement",
+      "status": "claimed",
       "issue": 62,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/62"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/62",
+      "claimedBy": "dtq1997",
+      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/62#issuecomment-7465560016"
     }
   ],
   "contributors": [
@@ -1020,28 +1072,28 @@ window.MONOTONE_PROGRESS = {
     },
     {
       "login": "Fenyutanchan",
-      "leanLines": 1080,
+      "leanLines": 2479,
       "isHost": false,
       "profileUrl": "https://github.com/Fenyutanchan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32387646?v=4"
     },
     {
       "login": "dtq1997",
-      "leanLines": 1228,
+      "leanLines": 6490,
       "isHost": false,
       "profileUrl": "https://github.com/dtq1997",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33800880?v=4"
     },
     {
       "login": "qq290637843",
-      "leanLines": 752,
+      "leanLines": 33730,
       "isHost": false,
       "profileUrl": "https://github.com/qq290637843",
       "avatarUrl": "https://avatars.githubusercontent.com/u/52362189?v=4"
     },
     {
       "login": "DivergentNonsense",
-      "leanLines": 245,
+      "leanLines": 512,
       "isHost": false,
       "profileUrl": "https://github.com/DivergentNonsense",
       "avatarUrl": "https://avatars.githubusercontent.com/u/40524687?v=4"
