@@ -1,6 +1,10 @@
 .hero h1 { font-size: clamp(1.9rem, 3vw, 3rem); }
 .depth-demo { max-width: 308px; padding: 0 11px 9px; transform: none; color: #e7e3fe; }
 .depth-demo canvas { aspect-ratio: 400 / 364; }
+.hero-formula { white-space: nowrap; }
+@media (min-width: 1050px) {
+  .depth-demo { justify-self: start; transform: translate(-8px, clamp(-64px, calc(-12px - (100vw - 1400px) * .52), -12px)); }
+}
 .depth-slider { display: grid; min-width: 0; align-items: center; gap: 3px; font-size: .81rem; }
 .rotation-slider { margin: 2px 0 8px; }
 .depth-slider > span:first-child { display: flex; justify-content: space-between; }

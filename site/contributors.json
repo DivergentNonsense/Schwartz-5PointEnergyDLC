@@ -8,30 +8,37 @@
   },
   {
     "login": "Fenyutanchan",
-    "leanLines": 1080,
+    "leanLines": 5609,
     "isHost": false,
     "profileUrl": "https://github.com/Fenyutanchan",
     "avatarUrl": "https://avatars.githubusercontent.com/u/32387646?v=4"
   },
   {
     "login": "dtq1997",
-    "leanLines": 1228,
+    "leanLines": 11909,
     "isHost": false,
     "profileUrl": "https://github.com/dtq1997",
     "avatarUrl": "https://avatars.githubusercontent.com/u/33800880?v=4"
   },
   {
     "login": "qq290637843",
-    "leanLines": 752,
+    "leanLines": 34728,
     "isHost": false,
     "profileUrl": "https://github.com/qq290637843",
     "avatarUrl": "https://avatars.githubusercontent.com/u/52362189?v=4"
   },
   {
     "login": "DivergentNonsense",
-    "leanLines": 245,
+    "leanLines": 4317,
     "isHost": false,
     "profileUrl": "https://github.com/DivergentNonsense",
     "avatarUrl": "https://avatars.githubusercontent.com/u/40524687?v=4"
+  },
+  {
+    "login": "txia36079-bot",
+    "leanLines": 734,
+    "isHost": false,
+    "profileUrl": "https://github.com/txia36079-bot",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/363140730?v=4"
   }
 ]

@@ -47,6 +47,8 @@ python scripts/verify_task.py F-7 --statement
 认领数值任务时，按该任务卡选用固定证书和对应复核命令，再在 Lean 中交付指定定理。B02 的单包及全量重放入口见 B02 任务卡。[数值实现与复核](reference/numerics/README.md)
 
 
+上游仍在证明时，按任务卡登记的条件签名提交。把上游结论作为显式参数，用 `--conditional` 核对类型和传递公理，待上游合入后再用 `--closed` 验收原题。[条件证明与闭合](CONTRIBUTING.md#条件证明与闭合)
+
 ## GitHub Actions 云端验收
 
 1. 从自己的 fork 向本仓库的 `main` 提交 PR，并在 PR 说明中链接任务 Issue 和认领留言。
