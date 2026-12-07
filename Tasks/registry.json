@@ -1726,7 +1726,7 @@
       "sources": [
         "N10"
       ],
-      "status": "claimed",
+      "status": "conditional",
       "solution": "FivePointMonotone/Solutions/Main/M1.lean",
       "solutionModule": "FivePointMonotone.Solutions.Main.M1",
       "delivery": "FivePointMonotone.Solutions.Main.m1",
@@ -1768,7 +1768,7 @@
       "sources": [
         "N10"
       ],
-      "status": "claimed",
+      "status": "conditional",
       "solution": "FivePointMonotone/Solutions/Main/M2.lean",
       "solutionModule": "FivePointMonotone.Solutions.Main.M2",
       "delivery": "FivePointMonotone.Solutions.Main.m2",
