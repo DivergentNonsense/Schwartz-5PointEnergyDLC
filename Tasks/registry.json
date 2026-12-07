@@ -749,14 +749,12 @@
         "R28",
         "R31"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Riesz/RZ8.lean",
       "solutionModule": "FivePointMonotone.Solutions.Riesz.RZ8",
       "delivery": "FivePointMonotone.Solutions.Riesz.rz8",
       "issue": 21,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21#issuecomment-7464328858"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21"
     },
     {
       "id": "RZ-9",

@@ -27,7 +27,7 @@
 | RZ-5 | [临界区间的 Bernstein 比较与取等分类](Tasks/Riesz/RZ-5.md) | RZ-3, RZ-10, RZ-13, RZ-14 | 已验收 · [#18](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18) |
 | RZ-6 | [临界区间五个 Bernstein 系数的统一认证](Tasks/Riesz/RZ-6.md) | 公共定义 | 已验收 · [#19](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/19) |
 | RZ-7 | [大指数的剩余区域下界与极小分类](Tasks/Riesz/RZ-7.md) | F-1, RZ-2, RZ-3, RZ-10, RZ-15 | 已验收 · [#20](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20) |
-| RZ-8 | [正指数相变与临界点并列构型](Tasks/Riesz/RZ-8.md) | F-1, RZ-2, RZ-3, RZ-4, RZ-5, RZ-6, RZ-7, RZ-16 | [#21](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21#issuecomment-7464328858) |
+| RZ-8 | [正指数相变与临界点并列构型](Tasks/Riesz/RZ-8.md) | F-1, RZ-2, RZ-3, RZ-4, RZ-5, RZ-6, RZ-7, RZ-16 | 已验收 · [#21](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21) |
 | RZ-9 | [负指数势的积分表示与严格极小性](Tasks/Riesz/RZ-9.md) | F-1, RZ-17 | [#22](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22) · [@Fenyutanchan](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22#issuecomment-7463968057) |
 | RZ-10 | [两深度能量的偏导与固定差值的强凸性](Tasks/Riesz/RZ-10.md) | 公共定义 | 已验收 · [#23](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/23) |
 | RZ-11 | [小指数差商的曲率估计与严格比较](Tasks/Riesz/RZ-11.md) | 公共定义 | 已验收 · [#24](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/24) |

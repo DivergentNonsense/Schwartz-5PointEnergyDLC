@@ -45,5 +45,6 @@
   "RZ-5": "FivePointMonotone.Solutions.Riesz.rz5",
   "G-9": "FivePointMonotone.Solutions.Geometry.g9",
   "G-11": "FivePointMonotone.Solutions.Geometry.g11",
-  "G-20": "FivePointMonotone.Solutions.Geometry.g20"
+  "G-20": "FivePointMonotone.Solutions.Geometry.g20",
+  "RZ-8": "FivePointMonotone.Solutions.Riesz.rz8"
 }
