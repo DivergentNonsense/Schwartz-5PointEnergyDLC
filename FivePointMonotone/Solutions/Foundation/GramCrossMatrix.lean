@@ -30,7 +30,10 @@ namespace FivePointMonotone.Solutions.Foundation.GramCrossMatrix
 open Lean Elab Command GramOrbitCheck GramAssembly GramProduct GramChunk GramWitness
 
 /-- Evaluate the ten matrix bands separately and multiply by the row's Gram factors. -/
-elab "gram_matrix_row " out:ident " from " row:ident : command => do
+elab "gram_matrix_row " out:ident " from " row:ident " bandWidth " n:num : command => do
+  -- With width 4 a matrix band is checked in one kernel multiplication.
+  -- The default keeps the existing split for callers with larger products.
+
   let name (s : String) := mkIdent (out.getId.appendAfter s)
   let cache (p : Ident) (e : Term) : CommandElabM Ident := do
     let h := mkIdent (p.getId.appendAfter "_spec")
@@ -55,7 +58,7 @@ elab "gram_matrix_row " out:ident " from " row:ident : command => do
     let hb ← cache band b
     let p := name s!"_prod{i}"
     let hp := mkIdent (p.getId.appendAfter "_spec")
-    elabCommand (← `(gram_product $p from $lin times $band width 12))
+    elabCommand (← `(gram_product $p from $lin times $band width $n))
     let n := name s!"_sum{i}"
     let en := name s!"_expr{i}"
     let hn := name s!"_sum{i}_spec"
@@ -76,4 +79,7 @@ elab "gram_matrix_row " out:ident " from " row:ident : command => do
     rw [show eval g (rowPoly $row) = eval g (.mul (matrixFactor (factors $row)) $e) from
       eval_cross_factored g _ _ _]
     exact product $hf $h $hp g))
+macro "gram_matrix_row " out:ident " from " row:ident : command =>
+  `(gram_matrix_row $out from $row bandWidth 12)
+
 end FivePointMonotone.Solutions.Foundation.GramCrossMatrix

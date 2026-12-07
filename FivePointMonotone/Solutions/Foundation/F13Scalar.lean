@@ -1,12 +1,4 @@
 import FivePointMonotone.Solutions.Foundation.F13Minor
-import FivePointMonotone.Solutions.Foundation.F13Scalar0
-import FivePointMonotone.Solutions.Foundation.F13Scalar1
-import FivePointMonotone.Solutions.Foundation.F13Scalar2
-import FivePointMonotone.Solutions.Foundation.F13ScalarExtra0
-import FivePointMonotone.Solutions.Foundation.F13ScalarExtra1
-import FivePointMonotone.Solutions.Foundation.F13ScalarExtra2
-import FivePointMonotone.Solutions.Foundation.F13ScalarExtra3
-import FivePointMonotone.Solutions.Foundation.F13ScalarExtra4
-import FivePointMonotone.Solutions.Foundation.F13ScalarExtra5
-import FivePointMonotone.Solutions.Foundation.F13ScalarExtra6
 import FivePointMonotone.Solutions.Foundation.F13ScalarExtra7
+
+/-! Compile the dense scalar batches in sequence to bound peak memory. -/
