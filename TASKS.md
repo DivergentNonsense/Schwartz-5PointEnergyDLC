@@ -20,7 +20,7 @@
 | F-12 | [负 Riesz 专用混合四次势](Tasks/Foundation/F-12.md) | F-11 | 已验收 · [#11](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/11) |
 | F-13 | [六阶矩的锐下界](Tasks/Foundation/F-13.md) | F-11 | [#12](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12) · [@DivergentNonsense](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/12#issuecomment-7462098538) |
 | F-14 | [大圆上的五点接触界](Tasks/Foundation/F-14.md) | F-1 | 已验收 · [#13](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/13) |
-| RZ-1 | [正指数极小构型的镜面对称](Tasks/Riesz/RZ-1.md) | G-1, G-2, G-13 | [#14](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14#issuecomment-7462274645) |
+| RZ-1 | [正指数极小构型的镜面对称](Tasks/Riesz/RZ-1.md) | G-1, G-2, G-13 | 已验收 · [#14](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14) |
 | RZ-2 | [正指数存在性与两深度归约](Tasks/Riesz/RZ-2.md) | F-1, RZ-1, G-2, G-5 | [#15](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15#issuecomment-7463583043) |
 | RZ-3 | [最优对角纬深与最优能量导数](Tasks/Riesz/RZ-3.md) | RZ-10 | 已验收 · [#16](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/16) |
 | RZ-4 | [小指数区间的严格极小比较](Tasks/Riesz/RZ-4.md) | F-1, RZ-2, RZ-3, RZ-10, RZ-11 | 已验收 · [#17](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17) |
@@ -33,7 +33,7 @@
 | RZ-11 | [小指数差商的曲率估计与严格比较](Tasks/Riesz/RZ-11.md) | 公共定义 | 已验收 · [#24](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/24) |
 | RZ-12 | [重复节点 Hermite 递推与实余项](Tasks/Riesz/RZ-12.md) | 公共定义 | 已验收 · [#25](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/25) |
 | RZ-13 | [临界参考曲线的能量下插值](Tasks/Riesz/RZ-13.md) | RZ-3, RZ-10, RZ-12 | 已验收 · [#26](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26) |
-| RZ-14 | [临界参考曲线的均值梯度双侧包围](Tasks/Riesz/RZ-14.md) | RZ-3, RZ-10, RZ-12, RZ-13 | [#27](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27#issuecomment-7463010319) |
+| RZ-14 | [临界参考曲线的均值梯度双侧包围](Tasks/Riesz/RZ-14.md) | RZ-3, RZ-10, RZ-12, RZ-13 | 已验收 · [#27](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27) |
 | RZ-15 | [大指数窄条带的驻点排除](Tasks/Riesz/RZ-15.md) | RZ-10 | 已验收 · [#28](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/28) |
 | RZ-16 | [相变指数两端的有理幂证书](Tasks/Riesz/RZ-16.md) | RZ-3 | 已验收 · [#29](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29) |
 | RZ-17 | [有理核的唯一极小构型](Tasks/Riesz/RZ-17.md) | F-1, F-3, F-12 | [#30](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30) · [@Fenyutanchan](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30#issuecomment-7463855502) |

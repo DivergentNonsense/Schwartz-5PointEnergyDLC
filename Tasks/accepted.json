@@ -36,5 +36,7 @@
   "G-2": "FivePointMonotone.Solutions.Geometry.g2",
   "RZ-4": "FivePointMonotone.Solutions.Riesz.rz4",
   "RZ-13": "FivePointMonotone.Solutions.Riesz.rz13",
-  "RZ-7": "FivePointMonotone.Solutions.Riesz.rz7"
+  "RZ-7": "FivePointMonotone.Solutions.Riesz.rz7",
+  "RZ-1": "FivePointMonotone.Solutions.Riesz.rz1",
+  "RZ-14": "FivePointMonotone.Solutions.Riesz.rz14"
 }
