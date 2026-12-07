@@ -29,3 +29,16 @@ def NegativePhaseTransition : Prop :=
 python scripts/verify_task.py RZ-9 --statement
 python scripts/verify_task.py RZ-9
 ~~~
+
+## 独立交付与依赖
+
+把有理核唯一极小性作为显式前提。积分表示、能量比较与严格性留在 RZ-9；将 RZ-17 的实际定理代入后再登记负指数分支闭合。
+
+登记的条件声明与完整类型
+
+~~~lean
+FivePointMonotone.Solutions.Riesz.rz9_of : FivePointMonotone.Riesz.RationalKernelMinimum → FivePointMonotone.Riesz.NegativePhaseTransition
+~~~
+
+条件验收运行 `python scripts/verify_task.py RZ-9 --conditional`。
+组装完整定理后运行 `python scripts/verify_task.py RZ-9 --closed`。

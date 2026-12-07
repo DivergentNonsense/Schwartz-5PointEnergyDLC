@@ -1,5 +1,5 @@
 window.MONOTONE_PROGRESS = {
-  "stamp": "2026-12-07T10:00+08:00",
+  "stamp": "2026-12-07T10:17+08:00",
   "groups": [
     {
       "id": "F",
@@ -250,11 +250,9 @@ window.MONOTONE_PROGRESS = {
         "G-2",
         "G-5"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 15,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15#issuecomment-7463583043"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15"
     },
     {
       "id": "RZ-3",
@@ -301,11 +299,9 @@ window.MONOTONE_PROGRESS = {
         "RZ-13",
         "RZ-14"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 18,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18#issuecomment-7463113911"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18"
     },
     {
       "id": "RZ-6",
@@ -622,11 +618,9 @@ window.MONOTONE_PROGRESS = {
         "G-7",
         "G-19"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 38,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38#issuecomment-7464562738"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38"
     },
     {
       "id": "G-9",
@@ -640,11 +634,9 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "G-8"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 39,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/39",
-      "claimedBy": "qq290637843",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/39#issuecomment-7464970861"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/39"
     },
     {
       "id": "G-10",
@@ -662,7 +654,8 @@ window.MONOTONE_PROGRESS = {
         "G-9",
         "G-13",
         "G-20",
-        "G-21"
+        "G-21",
+        "G-12"
       ],
       "status": "claimed",
       "issue": 40,
@@ -680,11 +673,9 @@ window.MONOTONE_PROGRESS = {
       "deps": [
         "G-9"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 41,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/41",
-      "claimedBy": "qq290637843",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/41#issuecomment-7465203373"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/41"
     },
     {
       "id": "G-12",
@@ -698,7 +689,8 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "F-6",
         "F-7",
-        "G-8"
+        "G-8",
+        "G-20"
       ],
       "status": "claimed",
       "issue": 42,
@@ -818,11 +810,9 @@ window.MONOTONE_PROGRESS = {
         "F-2",
         "G-8"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 50,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/50",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/50#issuecomment-7464896055"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/50"
     },
     {
       "id": "G-21",
@@ -1057,14 +1047,14 @@ window.MONOTONE_PROGRESS = {
     },
     {
       "login": "dtq1997",
-      "leanLines": 9329,
+      "leanLines": 10806,
       "isHost": false,
       "profileUrl": "https://github.com/dtq1997",
       "avatarUrl": "https://avatars.githubusercontent.com/u/33800880?v=4"
     },
     {
       "login": "qq290637843",
-      "leanLines": 33730,
+      "leanLines": 34728,
       "isHost": false,
       "profileUrl": "https://github.com/qq290637843",
       "avatarUrl": "https://avatars.githubusercontent.com/u/52362189?v=4"

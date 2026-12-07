@@ -240,6 +240,41 @@ for row in rows:
         row["status"]="claimed"
         row["claimedBy"]=claim["login"]
         row["claimUrl"]=claim["url"]
+conditional_plan=json.loads((tasks/"conditional-plan.json").read_text(encoding="utf-8"))
+conditional_file=tasks/"conditional-accepted.json"
+conditional_accepted=json.loads(conditional_file.read_text(encoding="utf-8")) if conditional_file.is_file() else {}
+by_id={row["id"]: row for row in rows}
+assert set(conditional_plan) <= ids
+assert set(conditional_accepted) <= set(conditional_plan)
+for key, plan in conditional_plan.items():
+    row=by_id[key]
+    requires=plan.get("requires", [])
+    assert set(requires) <= ids - {key} and len(set(requires))==len(requires)
+    for dependency in requires:
+        if dependency not in row["deps"]:
+            row["deps"].append(dependency)
+    section=["", "", "## 独立交付与依赖", "", plan["guide"]]
+    if requires:
+        delivery=row["delivery"].rsplit(".", 1)[0]+"."+plan.get("name", row["delivery"].rsplit(".",1)[1]+"_conditional")
+        row["conditional"]={
+            "delivery": delivery,
+            "requires": requires,
+            "premises": [by_id[d]["statement"] for d in requires],
+            "modules": sorted({by_id[d]["module"] for d in requires} | {row["module"]}),
+        }
+        section += ["", "登记的条件声明与完整类型", "", "~~~lean",
+                    delivery+" : "+" → ".join(row["conditional"]["premises"]+[row["statement"]]),
+                    "~~~", "", f"条件验收运行 `python scripts/verify_task.py {key} --conditional`。",
+                    f"组装完整定理后运行 `python scripts/verify_task.py {key} --closed`。"]
+    if key in conditional_accepted:
+        assert requires and conditional_accepted[key]==row["conditional"]["delivery"]
+        assert (root/row["solution"]).is_file()
+        if row["status"]!="complete":
+            row["status"]="conditional"
+    card=root/row["card"]
+    heading="\n\n## 独立交付与依赖\n"
+    current=card.read_text(encoding="utf-8-sig").split(heading, 1)[0].rstrip()
+    card.write_text(current+"\n".join(section)+"\n", encoding="utf-8")
 visited=set()
 visiting=set()
 deps={t["id"]:t["deps"] for t in rows}
@@ -270,8 +305,10 @@ for task in rows:
     if "issue" in task:
         link=f"[#{task['issue']}]({task['issueUrl']})"
         claim=f"已验收 · {link}" if task["status"]=="complete" else link
-        if task["status"]=="claimed":
+        if "claimedBy" in task:
             claim=f"{link} · [@{task['claimedBy']}]({task['claimUrl']})"
+        if task["status"]=="conditional":
+            claim=f"条件证明已合并 · {claim}"
     guide.append(f"| {task['id']} | [{task['title']}]({task['card']}) | "
                  f"{', '.join(task['deps']) or '公共定义'} | {claim} |")
 (root/"TASKS.md").write_text("\n".join(guide)+"\n",encoding="utf-8")

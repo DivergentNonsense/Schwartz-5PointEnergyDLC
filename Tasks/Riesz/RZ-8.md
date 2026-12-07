@@ -28,3 +28,7 @@ def PositivePhaseTransition : Prop :=
 python scripts/verify_task.py RZ-8 --statement
 python scripts/verify_task.py RZ-8
 ~~~
+
+## 独立交付与依赖
+
+用已合入主线的 RZ-2、RZ-4、RZ-5、RZ-6、RZ-7、RZ-16 闭合正指数相变。同步主分支后，交付范围收敛到 RZ-8 的拼接和临界共存。
