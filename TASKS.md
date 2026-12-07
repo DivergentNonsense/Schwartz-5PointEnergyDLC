@@ -23,22 +23,22 @@
 | RZ-1 | [正指数极小构型的镜面对称](Tasks/Riesz/RZ-1.md) | G-1, G-2, G-13 | [#14](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/14#issuecomment-7462274645) |
 | RZ-2 | [正指数存在性与两深度归约](Tasks/Riesz/RZ-2.md) | F-1, RZ-1, G-2, G-5 | [#15](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/15#issuecomment-7463583043) |
 | RZ-3 | [最优对角纬深与最优能量导数](Tasks/Riesz/RZ-3.md) | RZ-10 | 已验收 · [#16](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/16) |
-| RZ-4 | [小指数区间的严格极小比较](Tasks/Riesz/RZ-4.md) | F-1, RZ-2, RZ-3, RZ-10, RZ-11 | [#17](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17#issuecomment-7462740529) |
+| RZ-4 | [小指数区间的严格极小比较](Tasks/Riesz/RZ-4.md) | F-1, RZ-2, RZ-3, RZ-10, RZ-11 | 已验收 · [#17](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/17) |
 | RZ-5 | [临界区间的 Bernstein 比较与取等分类](Tasks/Riesz/RZ-5.md) | RZ-3, RZ-10, RZ-13, RZ-14 | [#18](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/18#issuecomment-7463113911) |
 | RZ-6 | [临界区间五个 Bernstein 系数的统一认证](Tasks/Riesz/RZ-6.md) | 公共定义 | 已验收 · [#19](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/19) |
-| RZ-7 | [大指数的剩余区域下界与极小分类](Tasks/Riesz/RZ-7.md) | F-1, RZ-2, RZ-3, RZ-10, RZ-15 | [#20](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20#issuecomment-7463263587) |
+| RZ-7 | [大指数的剩余区域下界与极小分类](Tasks/Riesz/RZ-7.md) | F-1, RZ-2, RZ-3, RZ-10, RZ-15 | 已验收 · [#20](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/20) |
 | RZ-8 | [正指数相变与临界点并列构型](Tasks/Riesz/RZ-8.md) | F-1, RZ-2, RZ-3, RZ-4, RZ-5, RZ-6, RZ-7, RZ-16 | [#21](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/21#issuecomment-7464328858) |
 | RZ-9 | [负指数势的积分表示与严格极小性](Tasks/Riesz/RZ-9.md) | F-1, RZ-17 | [#22](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22) · [@Fenyutanchan](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/22#issuecomment-7463968057) |
 | RZ-10 | [两深度能量的偏导与固定差值的强凸性](Tasks/Riesz/RZ-10.md) | 公共定义 | 已验收 · [#23](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/23) |
 | RZ-11 | [小指数差商的曲率估计与严格比较](Tasks/Riesz/RZ-11.md) | 公共定义 | 已验收 · [#24](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/24) |
 | RZ-12 | [重复节点 Hermite 递推与实余项](Tasks/Riesz/RZ-12.md) | 公共定义 | 已验收 · [#25](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/25) |
-| RZ-13 | [临界参考曲线的能量下插值](Tasks/Riesz/RZ-13.md) | RZ-3, RZ-10, RZ-12 | [#26](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26#issuecomment-7462818223) |
+| RZ-13 | [临界参考曲线的能量下插值](Tasks/Riesz/RZ-13.md) | RZ-3, RZ-10, RZ-12 | 已验收 · [#26](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/26) |
 | RZ-14 | [临界参考曲线的均值梯度双侧包围](Tasks/Riesz/RZ-14.md) | RZ-3, RZ-10, RZ-12, RZ-13 | [#27](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/27#issuecomment-7463010319) |
 | RZ-15 | [大指数窄条带的驻点排除](Tasks/Riesz/RZ-15.md) | RZ-10 | 已验收 · [#28](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/28) |
 | RZ-16 | [相变指数两端的有理幂证书](Tasks/Riesz/RZ-16.md) | RZ-3 | 已验收 · [#29](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/29) |
 | RZ-17 | [有理核的唯一极小构型](Tasks/Riesz/RZ-17.md) | F-1, F-3, F-12 | [#30](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30) · [@Fenyutanchan](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/30#issuecomment-7463855502) |
 | G-1 | [驻点应力的负方向与三维满张成](Tasks/Geometry/G-1.md) | F-1, G-13 | 已验收 · [#31](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/31) |
-| G-2 | [正重心与秩二应力分解](Tasks/Geometry/G-2.md) | F-1, G-1, G-13 | [#32](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/32) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/32#issuecomment-7461481440) |
+| G-2 | [正重心与秩二应力分解](Tasks/Geometry/G-2.md) | F-1, G-1, G-13 | 已验收 · [#32](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/32) |
 | G-3 | [居中三角形的正重心与三次参数恒等式](Tasks/Geometry/G-3.md) | 公共定义 | 已验收 · [#33](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33) |
 | G-4 | [三条固定边的等腰能量比较](Tasks/Geometry/G-4.md) | F-7, G-3, G-15, G-16 | 已验收 · [#34](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/34) |
 | G-5 | [圆心位于三角形内或边界时的镜像归约](Tasks/Geometry/G-5.md) | F-1, F-8, G-3, G-4, G-14, G-17 | [#35](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35) · [@Fenyutanchan](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35#issuecomment-7463157744) |
