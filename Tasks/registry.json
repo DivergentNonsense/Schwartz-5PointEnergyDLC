@@ -1205,14 +1205,12 @@
       "sources": [
         "G03"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Geometry/G10.lean",
       "solutionModule": "FivePointMonotone.Solutions.Geometry.G10",
       "delivery": "FivePointMonotone.Solutions.Geometry.g10",
       "issue": 40,
       "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/40",
-      "claimedBy": "dtq1997",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/40#issuecomment-7465286270",
       "conditional": {
         "delivery": "FivePointMonotone.Solutions.Geometry.g10_conditional",
         "requires": [
