@@ -41,7 +41,7 @@
 | G-2 | [正重心与秩二应力分解](Tasks/Geometry/G-2.md) | F-1, G-1, G-13 | 已验收 · [#32](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/32) |
 | G-3 | [居中三角形的正重心与三次参数恒等式](Tasks/Geometry/G-3.md) | 公共定义 | 已验收 · [#33](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/33) |
 | G-4 | [三条固定边的等腰能量比较](Tasks/Geometry/G-4.md) | F-7, G-3, G-15, G-16 | 已验收 · [#34](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/34) |
-| G-5 | [圆心位于三角形内或边界时的镜像归约](Tasks/Geometry/G-5.md) | F-1, F-8, G-3, G-4, G-14, G-17 | [#35](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35) · [@Fenyutanchan](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35#issuecomment-7463157744) |
+| G-5 | [圆心位于三角形内或边界时的镜像归约](Tasks/Geometry/G-5.md) | F-1, F-8, G-3, G-4, G-14, G-17 | 已验收 · [#35](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35) |
 | G-6 | [一固定点镜面的正四棱锥归约](Tasks/Geometry/G-6.md) | F-1, F-2 | 已验收 · [#36](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/36) |
 | G-7 | [开半圆坐标和偏离弧中点时的排除](Tasks/Geometry/G-7.md) | F-1, G-14, G-18 | 已验收 · [#37](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/37) |
 | G-8 | [镜面与全部正交对称构型分类](Tasks/Geometry/G-8.md) | F-1, F-2, F-3, F-5, F-6, F-8, F-14, G-5, G-6, G-7, G-19 | [#38](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38) · [@dtq1997](https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/38#issuecomment-7464562738) |

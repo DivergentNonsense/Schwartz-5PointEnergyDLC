@@ -1,5 +1,5 @@
 window.MONOTONE_PROGRESS = {
-  "stamp": "2026-12-07T09:52+08:00",
+  "stamp": "2026-12-07T10:00+08:00",
   "groups": [
     {
       "id": "F",
@@ -567,11 +567,9 @@ window.MONOTONE_PROGRESS = {
         "G-14",
         "G-17"
       ],
-      "status": "claimed",
+      "status": "complete",
       "issue": 35,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35",
-      "claimedBy": "Fenyutanchan",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35#issuecomment-7463157744"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35"
     },
     {
       "id": "G-6",
@@ -1052,7 +1050,7 @@ window.MONOTONE_PROGRESS = {
     },
     {
       "login": "Fenyutanchan",
-      "leanLines": 5017,
+      "leanLines": 5609,
       "isHost": false,
       "profileUrl": "https://github.com/Fenyutanchan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/32387646?v=4"

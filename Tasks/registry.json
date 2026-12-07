@@ -1061,14 +1061,12 @@
       "sources": [
         "C08"
       ],
-      "status": "claimed",
+      "status": "complete",
       "solution": "FivePointMonotone/Solutions/Geometry/G5.lean",
       "solutionModule": "FivePointMonotone.Solutions.Geometry.G5",
       "delivery": "FivePointMonotone.Solutions.Geometry.g5",
       "issue": 35,
-      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35",
-      "claimedBy": "Fenyutanchan",
-      "claimUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35#issuecomment-7463157744"
+      "issueUrl": "https://github.com/Phat-137/Schwartz-5PointEnergyDLC/issues/35"
     },
     {
       "id": "G-6",
