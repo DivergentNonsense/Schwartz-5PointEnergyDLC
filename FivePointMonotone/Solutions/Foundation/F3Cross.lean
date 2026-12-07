@@ -1,0 +1,13 @@
+import FivePointMonotone.Solutions.Foundation.F3Cross2A
+import FivePointMonotone.Solutions.Foundation.F3Cross2B
+import FivePointMonotone.Solutions.Foundation.F3Cross2C
+import FivePointMonotone.Solutions.Foundation.F3Cross2D
+import FivePointMonotone.Solutions.Foundation.F3Cross3A
+import FivePointMonotone.Solutions.Foundation.F3Cross3B
+import FivePointMonotone.Solutions.Foundation.F3Cross3C
+import FivePointMonotone.Solutions.Foundation.F3Cross3D
+import FivePointMonotone.Solutions.Foundation.F3Cross4A
+import FivePointMonotone.Solutions.Foundation.F3Cross4B
+import FivePointMonotone.Solutions.Foundation.F3Cross4C
+import FivePointMonotone.Solutions.Foundation.F3Cross4D
+import FivePointMonotone.Solutions.Foundation.F3Cross4E

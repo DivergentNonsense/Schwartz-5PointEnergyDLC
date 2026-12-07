@@ -1,0 +1,14 @@
+import FivePointMonotone.Solutions.Foundation.F3Rows
+import FivePointMonotone.Solutions.Foundation.GramCrossMatrix
+
+namespace FivePointMonotone.Solutions.Foundation
+open FivePointMonotone.Foundation GramWitness GramOrbitCheck GramCrossMatrix
+noncomputable section
+namespace LowGram
+set_option maxRecDepth 1000000
+gram_matrix_row nf4_16 from row4_16
+gram_matrix_row nf4_17 from row4_17
+gram_matrix_row nf4_18 from row4_18
+end LowGram
+end
+end FivePointMonotone.Solutions.Foundation
